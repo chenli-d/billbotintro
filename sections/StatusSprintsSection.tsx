@@ -4,11 +4,11 @@ import { motion } from "framer-motion";
 export default function StatusSprintsSection() {
   const cards = [
     {
-      title: "Current Status — Sprint 1",
+      title: "Sprint 1",
       bullets: [
-        "✅ Defined AI-first scope & problem",
-        "✅ Dataset prep & Donut fine-tune pipeline ready",
-        "✅ Branding & initial layout complete",
+        "Defined AI-first scope & problem",
+        "Dataset prep & Donut fine-tune pipeline ready",
+        "Branding & initial layout complete",
       ],
     },
     {
@@ -33,8 +33,8 @@ export default function StatusSprintsSection() {
 
   const steps = [
     { label: "S1: Research & Setup", done: true },
-    { label: "S2: Baseline Model", done: false },
-    { label: "S3: Integration & Demo", done: false },
+    { label: "S2: Baseline Model", done: true },
+    { label: "S3: Integration & Demo", done: true },
   ];
 
   return (

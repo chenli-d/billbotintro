@@ -101,7 +101,7 @@ export default function HomePage() {
 
         {/* 页脚 */}
         <p className="mt-14 text-xs text-gray-500 dark:text-gray-400">
-          Sprint 1 Deliverable · Deployed on Vercel
+         Final Presentation · Deployed on Vercel
         </p>
       </div>
     </main>

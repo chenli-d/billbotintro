@@ -57,7 +57,7 @@ export default function TopNav() {
               </span> */}
             </Link>
             <span className="hidden sm:inline-flex items-center rounded-full bg-blue-50 text-blue-700 dark:bg-blue-950/40 dark:text-blue-300 border border-blue-200/60 dark:border-blue-900 px-2.5 py-0.5 text-xs font-medium">
-              Sprint 1 Deliverable
+              Final Presentation
             </span>
           </div>
 
